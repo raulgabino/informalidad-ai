@@ -1,0 +1,2899 @@
+{
+  "nacional": {
+    "poblacion_ocupada": 63288895,
+    "tasa_informalidad": 0.584,
+    "exposicion_media_formal": 0.3938,
+    "exposicion_media_informal": 0.1565,
+    "exposicion_media": 0.2552,
+    "exposicion_teorica_media": 0.3466,
+    "ratio_formal_informal": 2.5,
+    "n_registros": 203688
+  },
+  "estados": [
+    {
+      "ent_code": "09",
+      "nombre": "Ciudad de México",
+      "poblacion": 5272738,
+      "informalidad": 0.5073,
+      "exposicion_efectiva": 0.4835,
+      "exposicion_teorica": 0.6379,
+      "acceso_digital": 0.9997,
+      "top_ocupaciones": [
+        {
+          "sinco": "4211",
+          "nombre": "Empleados de ventas, despachadores y dependientes en comerci",
+          "aioe": 0.631,
+          "empleo": 265105,
+          "informalidad": 0.616
+        },
+        {
+          "sinco": "4111",
+          "nombre": "Comerciantes en establecimientos",
+          "aioe": 0.944,
+          "empleo": 259172,
+          "informalidad": 0.984
+        },
+        {
+          "sinco": "3115",
+          "nombre": "Trabajadores de apoyo en actividades administrativas diversa",
+          "aioe": 0.898,
+          "empleo": 195874,
+          "informalidad": 0.197
+        },
+        {
+          "sinco": "8342",
+          "nombre": "Conductores de autobuses, camiones, camionetas, taxis y auto",
+          "aioe": 0.438,
+          "empleo": 174457,
+          "informalidad": 0.927
+        },
+        {
+          "sinco": "9611",
+          "nombre": "Trabajadores domésticos",
+          "aioe": 0.289,
+          "empleo": 145254,
+          "informalidad": 0.899
+        }
+      ],
+      "top_expuestas": [
+        {
+          "sinco": "2212",
+          "nombre": "Investigadores y profesionistas en matemáticas, estadística ",
+          "aioe": 0.997,
+          "empleo": 8890
+        },
+        {
+          "sinco": "2121",
+          "nombre": "Contadores y auditores",
+          "aioe": 0.989,
+          "empleo": 65115
+        },
+        {
+          "sinco": "1212",
+          "nombre": "Directores y gerentes en servicios contables, financieros, b",
+          "aioe": 0.981,
+          "empleo": 31048
+        },
+        {
+          "sinco": "1512",
+          "nombre": "Coordinadores y jefes de área en servicios contables, financ",
+          "aioe": 0.981,
+          "empleo": 15038
+        },
+        {
+          "sinco": "1524",
+          "nombre": "Coordinadores y jefes de área en servicios legales, jueces c",
+          "aioe": 0.978,
+          "empleo": 889
+        }
+      ]
+    },
+    {
+      "ent_code": "15",
+      "nombre": "México",
+      "poblacion": 8636238,
+      "informalidad": 0.5756,
+      "exposicion_efectiva": 0.3317,
+      "exposicion_teorica": 0.4531,
+      "acceso_digital": 0.7888,
+      "top_ocupaciones": [
+        {
+          "sinco": "4111",
+          "nombre": "Comerciantes en establecimientos",
+          "aioe": 0.944,
+          "empleo": 628737,
+          "informalidad": 0.989
+        },
+        {
+          "sinco": "4211",
+          "nombre": "Empleados de ventas, despachadores y dependientes en comerci",
+          "aioe": 0.631,
+          "empleo": 566040,
+          "informalidad": 0.669
+        },
+        {
+          "sinco": "8342",
+          "nombre": "Conductores de autobuses, camiones, camionetas, taxis y auto",
+          "aioe": 0.438,
+          "empleo": 314536,
+          "informalidad": 0.888
+        },
+        {
+          "sinco": "9611",
+          "nombre": "Trabajadores domésticos",
+          "aioe": 0.289,
+          "empleo": 307940,
+          "informalidad": 0.973
+        },
+        {
+          "sinco": "3115",
+          "nombre": "Trabajadores de apoyo en actividades administrativas diversa",
+          "aioe": 0.898,
+          "empleo": 241569,
+          "informalidad": 0.177
+        }
+      ],
+      "top_expuestas": [
+        {
+          "sinco": "2212",
+          "nombre": "Investigadores y profesionistas en matemáticas, estadística ",
+          "aioe": 0.997,
+          "empleo": 2945
+        },
+        {
+          "sinco": "2121",
+          "nombre": "Contadores y auditores",
+          "aioe": 0.989,
+          "empleo": 63727
+        },
+        {
+          "sinco": "1212",
+          "nombre": "Directores y gerentes en servicios contables, financieros, b",
+          "aioe": 0.981,
+          "empleo": 15305
+        },
+        {
+          "sinco": "1512",
+          "nombre": "Coordinadores y jefes de área en servicios contables, financ",
+          "aioe": 0.981,
+          "empleo": 5164
+        },
+        {
+          "sinco": "1224",
+          "nombre": "Jueces de juzgado, directores y gerentes en servicios legale",
+          "aioe": 0.978,
+          "empleo": 234
+        }
+      ]
+    },
+    {
+      "ent_code": "08",
+      "nombre": "Chihuahua",
+      "poblacion": 1927961,
+      "informalidad": 0.392,
+      "exposicion_efectiva": 0.2959,
+      "exposicion_teorica": 0.3589,
+      "acceso_digital": 0.6435,
+      "top_ocupaciones": [
+        {
+          "sinco": "8212",
+          "nombre": "Ensambladores y montadores de partes eléctricas y electrónic",
+          "aioe": 0.481,
+          "empleo": 92576,
+          "informalidad": 0.001
+        },
+        {
+          "sinco": "4211",
+          "nombre": "Empleados de ventas, despachadores y dependientes en comerci",
+          "aioe": 0.631,
+          "empleo": 84687,
+          "informalidad": 0.413
+        },
+        {
+          "sinco": "4111",
+          "nombre": "Comerciantes en establecimientos",
+          "aioe": 0.944,
+          "empleo": 68261,
+          "informalidad": 0.98
+        },
+        {
+          "sinco": "7121",
+          "nombre": "Albañiles, mamposteros y afines",
+          "aioe": 0.223,
+          "empleo": 65998,
+          "informalidad": 0.842
+        },
+        {
+          "sinco": "9621",
+          "nombre": "Barrenderos y trabajadores de limpieza (excepto en hoteles y",
+          "aioe": 0.33,
+          "empleo": 42866,
+          "informalidad": 0.223
+        }
+      ],
+      "top_expuestas": [
+        {
+          "sinco": "2212",
+          "nombre": "Investigadores y profesionistas en matemáticas, estadística ",
+          "aioe": 0.997,
+          "empleo": 241
+        },
+        {
+          "sinco": "2121",
+          "nombre": "Contadores y auditores",
+          "aioe": 0.989,
+          "empleo": 9161
+        },
+        {
+          "sinco": "1512",
+          "nombre": "Coordinadores y jefes de área en servicios contables, financ",
+          "aioe": 0.981,
+          "empleo": 1355
+        },
+        {
+          "sinco": "1212",
+          "nombre": "Directores y gerentes en servicios contables, financieros, b",
+          "aioe": 0.981,
+          "empleo": 2365
+        },
+        {
+          "sinco": "1224",
+          "nombre": "Jueces de juzgado, directores y gerentes en servicios legale",
+          "aioe": 0.978,
+          "empleo": 521
+        }
+      ]
+    },
+    {
+      "ent_code": "01",
+      "nombre": "Aguascalientes",
+      "poblacion": 711145,
+      "informalidad": 0.4561,
+      "exposicion_efectiva": 0.2954,
+      "exposicion_teorica": 0.376,
+      "acceso_digital": 0.679,
+      "top_ocupaciones": [
+        {
+          "sinco": "4211",
+          "nombre": "Empleados de ventas, despachadores y dependientes en comerci",
+          "aioe": 0.631,
+          "empleo": 40758,
+          "informalidad": 0.522
+        },
+        {
+          "sinco": "4111",
+          "nombre": "Comerciantes en establecimientos",
+          "aioe": 0.944,
+          "empleo": 28745,
+          "informalidad": 0.977
+        },
+        {
+          "sinco": "8211",
+          "nombre": "Ensambladores y montadores de herramientas, maquinaria, equi",
+          "aioe": 0.408,
+          "empleo": 21798,
+          "informalidad": 0.007
+        },
+        {
+          "sinco": "7121",
+          "nombre": "Albañiles, mamposteros y afines",
+          "aioe": 0.223,
+          "empleo": 21312,
+          "informalidad": 0.9
+        },
+        {
+          "sinco": "9611",
+          "nombre": "Trabajadores domésticos",
+          "aioe": 0.289,
+          "empleo": 19910,
+          "informalidad": 0.954
+        }
+      ],
+      "top_expuestas": [
+        {
+          "sinco": "2212",
+          "nombre": "Investigadores y profesionistas en matemáticas, estadística ",
+          "aioe": 0.997,
+          "empleo": 213
+        },
+        {
+          "sinco": "2121",
+          "nombre": "Contadores y auditores",
+          "aioe": 0.989,
+          "empleo": 7317
+        },
+        {
+          "sinco": "1212",
+          "nombre": "Directores y gerentes en servicios contables, financieros, b",
+          "aioe": 0.981,
+          "empleo": 1099
+        },
+        {
+          "sinco": "1512",
+          "nombre": "Coordinadores y jefes de área en servicios contables, financ",
+          "aioe": 0.981,
+          "empleo": 303
+        },
+        {
+          "sinco": "1226",
+          "nombre": "Directores en servicios de vigilancia y seguridad",
+          "aioe": 0.978,
+          "empleo": 86
+        }
+      ]
+    },
+    {
+      "ent_code": "19",
+      "nombre": "Nuevo León",
+      "poblacion": 3182541,
+      "informalidad": 0.3827,
+      "exposicion_efectiva": 0.2925,
+      "exposicion_teorica": 0.3584,
+      "acceso_digital": 0.6239,
+      "top_ocupaciones": [
+        {
+          "sinco": "4211",
+          "nombre": "Empleados de ventas, despachadores y dependientes en comerci",
+          "aioe": 0.631,
+          "empleo": 136314,
+          "informalidad": 0.415
+        },
+        {
+          "sinco": "4111",
+          "nombre": "Comerciantes en establecimientos",
+          "aioe": 0.944,
+          "empleo": 136051,
+          "informalidad": 0.988
+        },
+        {
+          "sinco": "8341",
+          "nombre": "Conductores de camiones, camionetas y automóviles de carga",
+          "aioe": 0.398,
+          "empleo": 89242,
+          "informalidad": 0.229
+        },
+        {
+          "sinco": "3115",
+          "nombre": "Trabajadores de apoyo en actividades administrativas diversa",
+          "aioe": 0.898,
+          "empleo": 86293,
+          "informalidad": 0.139
+        },
+        {
+          "sinco": "7121",
+          "nombre": "Albañiles, mamposteros y afines",
+          "aioe": 0.223,
+          "empleo": 81410,
+          "informalidad": 0.839
+        }
+      ],
+      "top_expuestas": [
+        {
+          "sinco": "2212",
+          "nombre": "Investigadores y profesionistas en matemáticas, estadística ",
+          "aioe": 0.997,
+          "empleo": 718
+        },
+        {
+          "sinco": "2121",
+          "nombre": "Contadores y auditores",
+          "aioe": 0.989,
+          "empleo": 27408
+        },
+        {
+          "sinco": "1212",
+          "nombre": "Directores y gerentes en servicios contables, financieros, b",
+          "aioe": 0.981,
+          "empleo": 10865
+        },
+        {
+          "sinco": "1512",
+          "nombre": "Coordinadores y jefes de área en servicios contables, financ",
+          "aioe": 0.981,
+          "empleo": 3754
+        },
+        {
+          "sinco": "1226",
+          "nombre": "Directores en servicios de vigilancia y seguridad",
+          "aioe": 0.978,
+          "empleo": 268
+        }
+      ]
+    },
+    {
+      "ent_code": "05",
+      "nombre": "Coahuila",
+      "poblacion": 1711599,
+      "informalidad": 0.3632,
+      "exposicion_efectiva": 0.2887,
+      "exposicion_teorica": 0.3504,
+      "acceso_digital": 0.6445,
+      "top_ocupaciones": [
+        {
+          "sinco": "4211",
+          "nombre": "Empleados de ventas, despachadores y dependientes en comerci",
+          "aioe": 0.631,
+          "empleo": 69546,
+          "informalidad": 0.354
+        },
+        {
+          "sinco": "8211",
+          "nombre": "Ensambladores y montadores de herramientas, maquinaria, equi",
+          "aioe": 0.408,
+          "empleo": 59855,
+          "informalidad": 0.002
+        },
+        {
+          "sinco": "4111",
+          "nombre": "Comerciantes en establecimientos",
+          "aioe": 0.944,
+          "empleo": 59260,
+          "informalidad": 0.978
+        },
+        {
+          "sinco": "7121",
+          "nombre": "Albañiles, mamposteros y afines",
+          "aioe": 0.223,
+          "empleo": 49643,
+          "informalidad": 0.848
+        },
+        {
+          "sinco": "8123",
+          "nombre": "Operadores de máquinas que cortan, perforan, doblan, troquel",
+          "aioe": 0.411,
+          "empleo": 46427,
+          "informalidad": 0.007
+        }
+      ],
+      "top_expuestas": [
+        {
+          "sinco": "2212",
+          "nombre": "Investigadores y profesionistas en matemáticas, estadística ",
+          "aioe": 0.997,
+          "empleo": 298
+        },
+        {
+          "sinco": "2121",
+          "nombre": "Contadores y auditores",
+          "aioe": 0.989,
+          "empleo": 14518
+        },
+        {
+          "sinco": "1212",
+          "nombre": "Directores y gerentes en servicios contables, financieros, b",
+          "aioe": 0.981,
+          "empleo": 3259
+        },
+        {
+          "sinco": "1512",
+          "nombre": "Coordinadores y jefes de área en servicios contables, financ",
+          "aioe": 0.981,
+          "empleo": 347
+        },
+        {
+          "sinco": "1224",
+          "nombre": "Jueces de juzgado, directores y gerentes en servicios legale",
+          "aioe": 0.978,
+          "empleo": 677
+        }
+      ]
+    },
+    {
+      "ent_code": "22",
+      "nombre": "Querétaro",
+      "poblacion": 1290682,
+      "informalidad": 0.4714,
+      "exposicion_efectiva": 0.283,
+      "exposicion_teorica": 0.3636,
+      "acceso_digital": 0.6382,
+      "top_ocupaciones": [
+        {
+          "sinco": "4211",
+          "nombre": "Empleados de ventas, despachadores y dependientes en comerci",
+          "aioe": 0.631,
+          "empleo": 73523,
+          "informalidad": 0.585
+        },
+        {
+          "sinco": "4111",
+          "nombre": "Comerciantes en establecimientos",
+          "aioe": 0.944,
+          "empleo": 53749,
+          "informalidad": 0.982
+        },
+        {
+          "sinco": "7121",
+          "nombre": "Albañiles, mamposteros y afines",
+          "aioe": 0.223,
+          "empleo": 45355,
+          "informalidad": 0.947
+        },
+        {
+          "sinco": "9611",
+          "nombre": "Trabajadores domésticos",
+          "aioe": 0.289,
+          "empleo": 38700,
+          "informalidad": 0.975
+        },
+        {
+          "sinco": "8341",
+          "nombre": "Conductores de camiones, camionetas y automóviles de carga",
+          "aioe": 0.398,
+          "empleo": 28809,
+          "informalidad": 0.368
+        }
+      ],
+      "top_expuestas": [
+        {
+          "sinco": "2212",
+          "nombre": "Investigadores y profesionistas en matemáticas, estadística ",
+          "aioe": 0.997,
+          "empleo": 686
+        },
+        {
+          "sinco": "2121",
+          "nombre": "Contadores y auditores",
+          "aioe": 0.989,
+          "empleo": 13234
+        },
+        {
+          "sinco": "1512",
+          "nombre": "Coordinadores y jefes de área en servicios contables, financ",
+          "aioe": 0.981,
+          "empleo": 824
+        },
+        {
+          "sinco": "1212",
+          "nombre": "Directores y gerentes en servicios contables, financieros, b",
+          "aioe": 0.981,
+          "empleo": 2466
+        },
+        {
+          "sinco": "1524",
+          "nombre": "Coordinadores y jefes de área en servicios legales, jueces c",
+          "aioe": 0.978,
+          "empleo": 502
+        }
+      ]
+    },
+    {
+      "ent_code": "06",
+      "nombre": "Colima",
+      "poblacion": 415213,
+      "informalidad": 0.5486,
+      "exposicion_efectiva": 0.2776,
+      "exposicion_teorica": 0.3718,
+      "acceso_digital": 0.6572,
+      "top_ocupaciones": [
+        {
+          "sinco": "4211",
+          "nombre": "Empleados de ventas, despachadores y dependientes en comerci",
+          "aioe": 0.631,
+          "empleo": 23184,
+          "informalidad": 0.505
+        },
+        {
+          "sinco": "6114",
+          "nombre": "Trabajadores en el cultivo de frutales",
+          "aioe": 0.443,
+          "empleo": 22344,
+          "informalidad": 0.908
+        },
+        {
+          "sinco": "4111",
+          "nombre": "Comerciantes en establecimientos",
+          "aioe": 0.944,
+          "empleo": 14726,
+          "informalidad": 0.991
+        },
+        {
+          "sinco": "8341",
+          "nombre": "Conductores de camiones, camionetas y automóviles de carga",
+          "aioe": 0.398,
+          "empleo": 13650,
+          "informalidad": 0.359
+        },
+        {
+          "sinco": "9611",
+          "nombre": "Trabajadores domésticos",
+          "aioe": 0.289,
+          "empleo": 11986,
+          "informalidad": 0.923
+        }
+      ],
+      "top_expuestas": [
+        {
+          "sinco": "2121",
+          "nombre": "Contadores y auditores",
+          "aioe": 0.989,
+          "empleo": 3541
+        },
+        {
+          "sinco": "1512",
+          "nombre": "Coordinadores y jefes de área en servicios contables, financ",
+          "aioe": 0.981,
+          "empleo": 319
+        },
+        {
+          "sinco": "1212",
+          "nombre": "Directores y gerentes en servicios contables, financieros, b",
+          "aioe": 0.981,
+          "empleo": 362
+        },
+        {
+          "sinco": "1524",
+          "nombre": "Coordinadores y jefes de área en servicios legales, jueces c",
+          "aioe": 0.978,
+          "empleo": 433
+        },
+        {
+          "sinco": "1226",
+          "nombre": "Directores en servicios de vigilancia y seguridad",
+          "aioe": 0.978,
+          "empleo": 176
+        }
+      ]
+    },
+    {
+      "ent_code": "02",
+      "nombre": "Baja California",
+      "poblacion": 1850053,
+      "informalidad": 0.3833,
+      "exposicion_efectiva": 0.2724,
+      "exposicion_teorica": 0.3373,
+      "acceso_digital": 0.6072,
+      "top_ocupaciones": [
+        {
+          "sinco": "4111",
+          "nombre": "Comerciantes en establecimientos",
+          "aioe": 0.944,
+          "empleo": 85910,
+          "informalidad": 0.989
+        },
+        {
+          "sinco": "4211",
+          "nombre": "Empleados de ventas, despachadores y dependientes en comerci",
+          "aioe": 0.631,
+          "empleo": 82775,
+          "informalidad": 0.38
+        },
+        {
+          "sinco": "7121",
+          "nombre": "Albañiles, mamposteros y afines",
+          "aioe": 0.223,
+          "empleo": 54732,
+          "informalidad": 0.844
+        },
+        {
+          "sinco": "8133",
+          "nombre": "Operadores de máquinas para la elaboración y ensamble de pro",
+          "aioe": 0.388,
+          "empleo": 54024,
+          "informalidad": 0.006
+        },
+        {
+          "sinco": "8212",
+          "nombre": "Ensambladores y montadores de partes eléctricas y electrónic",
+          "aioe": 0.481,
+          "empleo": 52532,
+          "informalidad": 0.009
+        }
+      ],
+      "top_expuestas": [
+        {
+          "sinco": "2212",
+          "nombre": "Investigadores y profesionistas en matemáticas, estadística ",
+          "aioe": 0.997,
+          "empleo": 251
+        },
+        {
+          "sinco": "2121",
+          "nombre": "Contadores y auditores",
+          "aioe": 0.989,
+          "empleo": 17394
+        },
+        {
+          "sinco": "1512",
+          "nombre": "Coordinadores y jefes de área en servicios contables, financ",
+          "aioe": 0.981,
+          "empleo": 527
+        },
+        {
+          "sinco": "1212",
+          "nombre": "Directores y gerentes en servicios contables, financieros, b",
+          "aioe": 0.981,
+          "empleo": 1919
+        },
+        {
+          "sinco": "1224",
+          "nombre": "Jueces de juzgado, directores y gerentes en servicios legale",
+          "aioe": 0.978,
+          "empleo": 418
+        }
+      ]
+    },
+    {
+      "ent_code": "14",
+      "nombre": "Jalisco",
+      "poblacion": 4112747,
+      "informalidad": 0.5412,
+      "exposicion_efectiva": 0.2689,
+      "exposicion_teorica": 0.363,
+      "acceso_digital": 0.6664,
+      "top_ocupaciones": [
+        {
+          "sinco": "4211",
+          "nombre": "Empleados de ventas, despachadores y dependientes en comerci",
+          "aioe": 0.631,
+          "empleo": 271391,
+          "informalidad": 0.664
+        },
+        {
+          "sinco": "4111",
+          "nombre": "Comerciantes en establecimientos",
+          "aioe": 0.944,
+          "empleo": 210656,
+          "informalidad": 0.988
+        },
+        {
+          "sinco": "7121",
+          "nombre": "Albañiles, mamposteros y afines",
+          "aioe": 0.223,
+          "empleo": 158560,
+          "informalidad": 0.84
+        },
+        {
+          "sinco": "9611",
+          "nombre": "Trabajadores domésticos",
+          "aioe": 0.289,
+          "empleo": 119465,
+          "informalidad": 0.97
+        },
+        {
+          "sinco": "8341",
+          "nombre": "Conductores de camiones, camionetas y automóviles de carga",
+          "aioe": 0.398,
+          "empleo": 115134,
+          "informalidad": 0.326
+        }
+      ],
+      "top_expuestas": [
+        {
+          "sinco": "2121",
+          "nombre": "Contadores y auditores",
+          "aioe": 0.989,
+          "empleo": 32048
+        },
+        {
+          "sinco": "1512",
+          "nombre": "Coordinadores y jefes de área en servicios contables, financ",
+          "aioe": 0.981,
+          "empleo": 438
+        },
+        {
+          "sinco": "1212",
+          "nombre": "Directores y gerentes en servicios contables, financieros, b",
+          "aioe": 0.981,
+          "empleo": 6222
+        },
+        {
+          "sinco": "1224",
+          "nombre": "Jueces de juzgado, directores y gerentes en servicios legale",
+          "aioe": 0.978,
+          "empleo": 1571
+        },
+        {
+          "sinco": "1226",
+          "nombre": "Directores en servicios de vigilancia y seguridad",
+          "aioe": 0.978,
+          "empleo": 257
+        }
+      ]
+    },
+    {
+      "ent_code": "17",
+      "nombre": "Morelos",
+      "poblacion": 964546,
+      "informalidad": 0.7015,
+      "exposicion_efectiva": 0.2536,
+      "exposicion_teorica": 0.3803,
+      "acceso_digital": 0.7107,
+      "top_ocupaciones": [
+        {
+          "sinco": "4211",
+          "nombre": "Empleados de ventas, despachadores y dependientes en comerci",
+          "aioe": 0.631,
+          "empleo": 73328,
+          "informalidad": 0.681
+        },
+        {
+          "sinco": "4111",
+          "nombre": "Comerciantes en establecimientos",
+          "aioe": 0.944,
+          "empleo": 57428,
+          "informalidad": 0.999
+        },
+        {
+          "sinco": "9611",
+          "nombre": "Trabajadores domésticos",
+          "aioe": 0.289,
+          "empleo": 45061,
+          "informalidad": 0.977
+        },
+        {
+          "sinco": "9111",
+          "nombre": "Trabajadores de apoyo en actividades agrícolas",
+          "aioe": 0.33,
+          "empleo": 36778,
+          "informalidad": 0.993
+        },
+        {
+          "sinco": "7121",
+          "nombre": "Albañiles, mamposteros y afines",
+          "aioe": 0.223,
+          "empleo": 32806,
+          "informalidad": 0.971
+        }
+      ],
+      "top_expuestas": [
+        {
+          "sinco": "2121",
+          "nombre": "Contadores y auditores",
+          "aioe": 0.989,
+          "empleo": 5721
+        },
+        {
+          "sinco": "1512",
+          "nombre": "Coordinadores y jefes de área en servicios contables, financ",
+          "aioe": 0.981,
+          "empleo": 406
+        },
+        {
+          "sinco": "1212",
+          "nombre": "Directores y gerentes en servicios contables, financieros, b",
+          "aioe": 0.981,
+          "empleo": 258
+        },
+        {
+          "sinco": "1524",
+          "nombre": "Coordinadores y jefes de área en servicios legales, jueces c",
+          "aioe": 0.978,
+          "empleo": 646
+        },
+        {
+          "sinco": "2112",
+          "nombre": "Profesionistas y consultores en mercadotecnia, publicidad, c",
+          "aioe": 0.976,
+          "empleo": 992
+        }
+      ]
+    },
+    {
+      "ent_code": "23",
+      "nombre": "Quintana Roo",
+      "poblacion": 1032584,
+      "informalidad": 0.483,
+      "exposicion_efectiva": 0.2434,
+      "exposicion_teorica": 0.3151,
+      "acceso_digital": 0.5803,
+      "top_ocupaciones": [
+        {
+          "sinco": "4211",
+          "nombre": "Empleados de ventas, despachadores y dependientes en comerci",
+          "aioe": 0.631,
+          "empleo": 58227,
+          "informalidad": 0.446
+        },
+        {
+          "sinco": "5116",
+          "nombre": "Meseros",
+          "aioe": 0.41,
+          "empleo": 43653,
+          "informalidad": 0.159
+        },
+        {
+          "sinco": "8342",
+          "nombre": "Conductores de autobuses, camiones, camionetas, taxis y auto",
+          "aioe": 0.438,
+          "empleo": 40403,
+          "informalidad": 0.685
+        },
+        {
+          "sinco": "3121",
+          "nombre": "Cajeros, taquilleros, receptores de apuestas y similares",
+          "aioe": 0.601,
+          "empleo": 30805,
+          "informalidad": 0.356
+        },
+        {
+          "sinco": "7121",
+          "nombre": "Albañiles, mamposteros y afines",
+          "aioe": 0.223,
+          "empleo": 29741,
+          "informalidad": 0.695
+        }
+      ],
+      "top_expuestas": [
+        {
+          "sinco": "2212",
+          "nombre": "Investigadores y profesionistas en matemáticas, estadística ",
+          "aioe": 0.997,
+          "empleo": 465
+        },
+        {
+          "sinco": "2121",
+          "nombre": "Contadores y auditores",
+          "aioe": 0.989,
+          "empleo": 8409
+        },
+        {
+          "sinco": "1512",
+          "nombre": "Coordinadores y jefes de área en servicios contables, financ",
+          "aioe": 0.981,
+          "empleo": 1107
+        },
+        {
+          "sinco": "1212",
+          "nombre": "Directores y gerentes en servicios contables, financieros, b",
+          "aioe": 0.981,
+          "empleo": 126
+        },
+        {
+          "sinco": "1226",
+          "nombre": "Directores en servicios de vigilancia y seguridad",
+          "aioe": 0.978,
+          "empleo": 445
+        }
+      ]
+    },
+    {
+      "ent_code": "26",
+      "nombre": "Sonora",
+      "poblacion": 1577047,
+      "informalidad": 0.4769,
+      "exposicion_efectiva": 0.2352,
+      "exposicion_teorica": 0.3044,
+      "acceso_digital": 0.5664,
+      "top_ocupaciones": [
+        {
+          "sinco": "4211",
+          "nombre": "Empleados de ventas, despachadores y dependientes en comerci",
+          "aioe": 0.631,
+          "empleo": 81080,
+          "informalidad": 0.436
+        },
+        {
+          "sinco": "7513",
+          "nombre": "Trabajadores en la elaboración de pan, tortilla, repostería,",
+          "aioe": 0.544,
+          "empleo": 54433,
+          "informalidad": 0.838
+        },
+        {
+          "sinco": "4111",
+          "nombre": "Comerciantes en establecimientos",
+          "aioe": 0.944,
+          "empleo": 52947,
+          "informalidad": 0.995
+        },
+        {
+          "sinco": "7121",
+          "nombre": "Albañiles, mamposteros y afines",
+          "aioe": 0.223,
+          "empleo": 43942,
+          "informalidad": 0.803
+        },
+        {
+          "sinco": "9111",
+          "nombre": "Trabajadores de apoyo en actividades agrícolas",
+          "aioe": 0.33,
+          "empleo": 41950,
+          "informalidad": 0.757
+        }
+      ],
+      "top_expuestas": [
+        {
+          "sinco": "2121",
+          "nombre": "Contadores y auditores",
+          "aioe": 0.989,
+          "empleo": 12286
+        },
+        {
+          "sinco": "1212",
+          "nombre": "Directores y gerentes en servicios contables, financieros, b",
+          "aioe": 0.981,
+          "empleo": 801
+        },
+        {
+          "sinco": "1512",
+          "nombre": "Coordinadores y jefes de área en servicios contables, financ",
+          "aioe": 0.981,
+          "empleo": 743
+        },
+        {
+          "sinco": "1226",
+          "nombre": "Directores en servicios de vigilancia y seguridad",
+          "aioe": 0.978,
+          "empleo": 909
+        },
+        {
+          "sinco": "1224",
+          "nombre": "Jueces de juzgado, directores y gerentes en servicios legale",
+          "aioe": 0.978,
+          "empleo": 143
+        }
+      ]
+    },
+    {
+      "ent_code": "24",
+      "nombre": "San Luis Potosí",
+      "poblacion": 1335877,
+      "informalidad": 0.5919,
+      "exposicion_efectiva": 0.233,
+      "exposicion_teorica": 0.3203,
+      "acceso_digital": 0.5942,
+      "top_ocupaciones": [
+        {
+          "sinco": "4211",
+          "nombre": "Empleados de ventas, despachadores y dependientes en comerci",
+          "aioe": 0.631,
+          "empleo": 84447,
+          "informalidad": 0.744
+        },
+        {
+          "sinco": "4111",
+          "nombre": "Comerciantes en establecimientos",
+          "aioe": 0.944,
+          "empleo": 70440,
+          "informalidad": 0.985
+        },
+        {
+          "sinco": "9111",
+          "nombre": "Trabajadores de apoyo en actividades agrícolas",
+          "aioe": 0.33,
+          "empleo": 51879,
+          "informalidad": 0.928
+        },
+        {
+          "sinco": "6111",
+          "nombre": "Trabajadores en el cultivo de maíz y/o frijol",
+          "aioe": 0.33,
+          "empleo": 45373,
+          "informalidad": 0.971
+        },
+        {
+          "sinco": "9221",
+          "nombre": "Trabajadores de apoyo en la construcción",
+          "aioe": 0.219,
+          "empleo": 39603,
+          "informalidad": 0.921
+        }
+      ],
+      "top_expuestas": [
+        {
+          "sinco": "2121",
+          "nombre": "Contadores y auditores",
+          "aioe": 0.989,
+          "empleo": 5624
+        },
+        {
+          "sinco": "1512",
+          "nombre": "Coordinadores y jefes de área en servicios contables, financ",
+          "aioe": 0.981,
+          "empleo": 269
+        },
+        {
+          "sinco": "1212",
+          "nombre": "Directores y gerentes en servicios contables, financieros, b",
+          "aioe": 0.981,
+          "empleo": 2069
+        },
+        {
+          "sinco": "1524",
+          "nombre": "Coordinadores y jefes de área en servicios legales, jueces c",
+          "aioe": 0.978,
+          "empleo": 261
+        },
+        {
+          "sinco": "2112",
+          "nombre": "Profesionistas y consultores en mercadotecnia, publicidad, c",
+          "aioe": 0.976,
+          "empleo": 2209
+        }
+      ]
+    },
+    {
+      "ent_code": "28",
+      "nombre": "Tamaulipas",
+      "poblacion": 1753251,
+      "informalidad": 0.4769,
+      "exposicion_efectiva": 0.2312,
+      "exposicion_teorica": 0.2975,
+      "acceso_digital": 0.5417,
+      "top_ocupaciones": [
+        {
+          "sinco": "4211",
+          "nombre": "Empleados de ventas, despachadores y dependientes en comerci",
+          "aioe": 0.631,
+          "empleo": 80880,
+          "informalidad": 0.496
+        },
+        {
+          "sinco": "4111",
+          "nombre": "Comerciantes en establecimientos",
+          "aioe": 0.944,
+          "empleo": 68657,
+          "informalidad": 0.993
+        },
+        {
+          "sinco": "8212",
+          "nombre": "Ensambladores y montadores de partes eléctricas y electrónic",
+          "aioe": 0.481,
+          "empleo": 50739,
+          "informalidad": 0.012
+        },
+        {
+          "sinco": "7121",
+          "nombre": "Albañiles, mamposteros y afines",
+          "aioe": 0.223,
+          "empleo": 50713,
+          "informalidad": 0.911
+        },
+        {
+          "sinco": "8341",
+          "nombre": "Conductores de camiones, camionetas y automóviles de carga",
+          "aioe": 0.398,
+          "empleo": 50447,
+          "informalidad": 0.184
+        }
+      ],
+      "top_expuestas": [
+        {
+          "sinco": "2121",
+          "nombre": "Contadores y auditores",
+          "aioe": 0.989,
+          "empleo": 17329
+        },
+        {
+          "sinco": "1512",
+          "nombre": "Coordinadores y jefes de área en servicios contables, financ",
+          "aioe": 0.981,
+          "empleo": 784
+        },
+        {
+          "sinco": "1212",
+          "nombre": "Directores y gerentes en servicios contables, financieros, b",
+          "aioe": 0.981,
+          "empleo": 2705
+        },
+        {
+          "sinco": "1224",
+          "nombre": "Jueces de juzgado, directores y gerentes en servicios legale",
+          "aioe": 0.978,
+          "empleo": 163
+        },
+        {
+          "sinco": "1524",
+          "nombre": "Coordinadores y jefes de área en servicios legales, jueces c",
+          "aioe": 0.978,
+          "empleo": 1388
+        }
+      ]
+    },
+    {
+      "ent_code": "11",
+      "nombre": "Guanajuato",
+      "poblacion": 3002948,
+      "informalidad": 0.5641,
+      "exposicion_efectiva": 0.2303,
+      "exposicion_teorica": 0.3161,
+      "acceso_digital": 0.5946,
+      "top_ocupaciones": [
+        {
+          "sinco": "4211",
+          "nombre": "Empleados de ventas, despachadores y dependientes en comerci",
+          "aioe": 0.631,
+          "empleo": 195863,
+          "informalidad": 0.683
+        },
+        {
+          "sinco": "4111",
+          "nombre": "Comerciantes en establecimientos",
+          "aioe": 0.944,
+          "empleo": 142702,
+          "informalidad": 0.999
+        },
+        {
+          "sinco": "7121",
+          "nombre": "Albañiles, mamposteros y afines",
+          "aioe": 0.223,
+          "empleo": 97838,
+          "informalidad": 0.886
+        },
+        {
+          "sinco": "9611",
+          "nombre": "Trabajadores domésticos",
+          "aioe": 0.289,
+          "empleo": 90866,
+          "informalidad": 0.97
+        },
+        {
+          "sinco": "9221",
+          "nombre": "Trabajadores de apoyo en la construcción",
+          "aioe": 0.219,
+          "empleo": 73943,
+          "informalidad": 0.941
+        }
+      ],
+      "top_expuestas": [
+        {
+          "sinco": "2121",
+          "nombre": "Contadores y auditores",
+          "aioe": 0.989,
+          "empleo": 17540
+        },
+        {
+          "sinco": "1212",
+          "nombre": "Directores y gerentes en servicios contables, financieros, b",
+          "aioe": 0.981,
+          "empleo": 1872
+        },
+        {
+          "sinco": "1512",
+          "nombre": "Coordinadores y jefes de área en servicios contables, financ",
+          "aioe": 0.981,
+          "empleo": 599
+        },
+        {
+          "sinco": "1224",
+          "nombre": "Jueces de juzgado, directores y gerentes en servicios legale",
+          "aioe": 0.978,
+          "empleo": 602
+        },
+        {
+          "sinco": "1226",
+          "nombre": "Directores en servicios de vigilancia y seguridad",
+          "aioe": 0.978,
+          "empleo": 450
+        }
+      ]
+    },
+    {
+      "ent_code": "03",
+      "nombre": "Baja California Sur",
+      "poblacion": 502105,
+      "informalidad": 0.4337,
+      "exposicion_efectiva": 0.2292,
+      "exposicion_teorica": 0.2867,
+      "acceso_digital": 0.5223,
+      "top_ocupaciones": [
+        {
+          "sinco": "4211",
+          "nombre": "Empleados de ventas, despachadores y dependientes en comerci",
+          "aioe": 0.631,
+          "empleo": 21254,
+          "informalidad": 0.365
+        },
+        {
+          "sinco": "9621",
+          "nombre": "Barrenderos y trabajadores de limpieza (excepto en hoteles y",
+          "aioe": 0.33,
+          "empleo": 18405,
+          "informalidad": 0.208
+        },
+        {
+          "sinco": "9611",
+          "nombre": "Trabajadores domésticos",
+          "aioe": 0.289,
+          "empleo": 15418,
+          "informalidad": 0.843
+        },
+        {
+          "sinco": "7121",
+          "nombre": "Albañiles, mamposteros y afines",
+          "aioe": 0.223,
+          "empleo": 15223,
+          "informalidad": 0.775
+        },
+        {
+          "sinco": "3121",
+          "nombre": "Cajeros, taquilleros, receptores de apuestas y similares",
+          "aioe": 0.601,
+          "empleo": 13766,
+          "informalidad": 0.316
+        }
+      ],
+      "top_expuestas": [
+        {
+          "sinco": "2121",
+          "nombre": "Contadores y auditores",
+          "aioe": 0.989,
+          "empleo": 4079
+        },
+        {
+          "sinco": "1512",
+          "nombre": "Coordinadores y jefes de área en servicios contables, financ",
+          "aioe": 0.981,
+          "empleo": 294
+        },
+        {
+          "sinco": "1212",
+          "nombre": "Directores y gerentes en servicios contables, financieros, b",
+          "aioe": 0.981,
+          "empleo": 375
+        },
+        {
+          "sinco": "1224",
+          "nombre": "Jueces de juzgado, directores y gerentes en servicios legale",
+          "aioe": 0.978,
+          "empleo": 243
+        },
+        {
+          "sinco": "1524",
+          "nombre": "Coordinadores y jefes de área en servicios legales, jueces c",
+          "aioe": 0.978,
+          "empleo": 402
+        }
+      ]
+    },
+    {
+      "ent_code": "29",
+      "nombre": "Tlaxcala",
+      "poblacion": 747313,
+      "informalidad": 0.6991,
+      "exposicion_efectiva": 0.2101,
+      "exposicion_teorica": 0.3204,
+      "acceso_digital": 0.6246,
+      "top_ocupaciones": [
+        {
+          "sinco": "4211",
+          "nombre": "Empleados de ventas, despachadores y dependientes en comerci",
+          "aioe": 0.631,
+          "empleo": 50337,
+          "informalidad": 0.804
+        },
+        {
+          "sinco": "4111",
+          "nombre": "Comerciantes en establecimientos",
+          "aioe": 0.944,
+          "empleo": 35568,
+          "informalidad": 0.987
+        },
+        {
+          "sinco": "9111",
+          "nombre": "Trabajadores de apoyo en actividades agrícolas",
+          "aioe": 0.33,
+          "empleo": 35033,
+          "informalidad": 0.959
+        },
+        {
+          "sinco": "9221",
+          "nombre": "Trabajadores de apoyo en la construcción",
+          "aioe": 0.219,
+          "empleo": 32867,
+          "informalidad": 0.933
+        },
+        {
+          "sinco": "7341",
+          "nombre": "Sastres y modistos, costureras y confeccionadores de prendas",
+          "aioe": 0.513,
+          "empleo": 27050,
+          "informalidad": 0.975
+        }
+      ],
+      "top_expuestas": [
+        {
+          "sinco": "2121",
+          "nombre": "Contadores y auditores",
+          "aioe": 0.989,
+          "empleo": 3330
+        },
+        {
+          "sinco": "1212",
+          "nombre": "Directores y gerentes en servicios contables, financieros, b",
+          "aioe": 0.981,
+          "empleo": 583
+        },
+        {
+          "sinco": "1512",
+          "nombre": "Coordinadores y jefes de área en servicios contables, financ",
+          "aioe": 0.981,
+          "empleo": 125
+        },
+        {
+          "sinco": "1524",
+          "nombre": "Coordinadores y jefes de área en servicios legales, jueces c",
+          "aioe": 0.978,
+          "empleo": 475
+        },
+        {
+          "sinco": "1226",
+          "nombre": "Directores en servicios de vigilancia y seguridad",
+          "aioe": 0.978,
+          "empleo": 262
+        }
+      ]
+    },
+    {
+      "ent_code": "21",
+      "nombre": "Puebla",
+      "poblacion": 3261374,
+      "informalidad": 0.7594,
+      "exposicion_efectiva": 0.2093,
+      "exposicion_teorica": 0.3228,
+      "acceso_digital": 0.6025,
+      "top_ocupaciones": [
+        {
+          "sinco": "9111",
+          "nombre": "Trabajadores de apoyo en actividades agrícolas",
+          "aioe": 0.33,
+          "empleo": 258957,
+          "informalidad": 0.993
+        },
+        {
+          "sinco": "4211",
+          "nombre": "Empleados de ventas, despachadores y dependientes en comerci",
+          "aioe": 0.631,
+          "empleo": 213126,
+          "informalidad": 0.773
+        },
+        {
+          "sinco": "4111",
+          "nombre": "Comerciantes en establecimientos",
+          "aioe": 0.944,
+          "empleo": 153710,
+          "informalidad": 0.99
+        },
+        {
+          "sinco": "9221",
+          "nombre": "Trabajadores de apoyo en la construcción",
+          "aioe": 0.219,
+          "empleo": 132499,
+          "informalidad": 0.973
+        },
+        {
+          "sinco": "6111",
+          "nombre": "Trabajadores en el cultivo de maíz y/o frijol",
+          "aioe": 0.33,
+          "empleo": 130895,
+          "informalidad": 1.0
+        }
+      ],
+      "top_expuestas": [
+        {
+          "sinco": "2121",
+          "nombre": "Contadores y auditores",
+          "aioe": 0.989,
+          "empleo": 20278
+        },
+        {
+          "sinco": "1212",
+          "nombre": "Directores y gerentes en servicios contables, financieros, b",
+          "aioe": 0.981,
+          "empleo": 2567
+        },
+        {
+          "sinco": "1512",
+          "nombre": "Coordinadores y jefes de área en servicios contables, financ",
+          "aioe": 0.981,
+          "empleo": 508
+        },
+        {
+          "sinco": "1226",
+          "nombre": "Directores en servicios de vigilancia y seguridad",
+          "aioe": 0.978,
+          "empleo": 308
+        },
+        {
+          "sinco": "1524",
+          "nombre": "Coordinadores y jefes de área en servicios legales, jueces c",
+          "aioe": 0.978,
+          "empleo": 888
+        }
+      ]
+    },
+    {
+      "ent_code": "32",
+      "nombre": "Zacatecas",
+      "poblacion": 748985,
+      "informalidad": 0.6584,
+      "exposicion_efectiva": 0.2078,
+      "exposicion_teorica": 0.2953,
+      "acceso_digital": 0.5716,
+      "top_ocupaciones": [
+        {
+          "sinco": "9111",
+          "nombre": "Trabajadores de apoyo en actividades agrícolas",
+          "aioe": 0.33,
+          "empleo": 63277,
+          "informalidad": 0.971
+        },
+        {
+          "sinco": "4211",
+          "nombre": "Empleados de ventas, despachadores y dependientes en comerci",
+          "aioe": 0.631,
+          "empleo": 48395,
+          "informalidad": 0.739
+        },
+        {
+          "sinco": "4111",
+          "nombre": "Comerciantes en establecimientos",
+          "aioe": 0.944,
+          "empleo": 38279,
+          "informalidad": 0.99
+        },
+        {
+          "sinco": "6111",
+          "nombre": "Trabajadores en el cultivo de maíz y/o frijol",
+          "aioe": 0.33,
+          "empleo": 33192,
+          "informalidad": 0.992
+        },
+        {
+          "sinco": "7121",
+          "nombre": "Albañiles, mamposteros y afines",
+          "aioe": 0.223,
+          "empleo": 31295,
+          "informalidad": 0.927
+        }
+      ],
+      "top_expuestas": [
+        {
+          "sinco": "2212",
+          "nombre": "Investigadores y profesionistas en matemáticas, estadística ",
+          "aioe": 0.997,
+          "empleo": 64
+        },
+        {
+          "sinco": "2121",
+          "nombre": "Contadores y auditores",
+          "aioe": 0.989,
+          "empleo": 4685
+        },
+        {
+          "sinco": "1212",
+          "nombre": "Directores y gerentes en servicios contables, financieros, b",
+          "aioe": 0.981,
+          "empleo": 238
+        },
+        {
+          "sinco": "1512",
+          "nombre": "Coordinadores y jefes de área en servicios contables, financ",
+          "aioe": 0.981,
+          "empleo": 59
+        },
+        {
+          "sinco": "1524",
+          "nombre": "Coordinadores y jefes de área en servicios legales, jueces c",
+          "aioe": 0.978,
+          "empleo": 268
+        }
+      ]
+    },
+    {
+      "ent_code": "30",
+      "nombre": "Veracruz",
+      "poblacion": 3427652,
+      "informalidad": 0.7179,
+      "exposicion_efectiva": 0.2013,
+      "exposicion_teorica": 0.2986,
+      "acceso_digital": 0.5786,
+      "top_ocupaciones": [
+        {
+          "sinco": "9111",
+          "nombre": "Trabajadores de apoyo en actividades agrícolas",
+          "aioe": 0.33,
+          "empleo": 288769,
+          "informalidad": 0.978
+        },
+        {
+          "sinco": "4211",
+          "nombre": "Empleados de ventas, despachadores y dependientes en comerci",
+          "aioe": 0.631,
+          "empleo": 238748,
+          "informalidad": 0.614
+        },
+        {
+          "sinco": "4111",
+          "nombre": "Comerciantes en establecimientos",
+          "aioe": 0.944,
+          "empleo": 162504,
+          "informalidad": 1.0
+        },
+        {
+          "sinco": "6111",
+          "nombre": "Trabajadores en el cultivo de maíz y/o frijol",
+          "aioe": 0.33,
+          "empleo": 155997,
+          "informalidad": 1.0
+        },
+        {
+          "sinco": "9611",
+          "nombre": "Trabajadores domésticos",
+          "aioe": 0.289,
+          "empleo": 147519,
+          "informalidad": 0.976
+        }
+      ],
+      "top_expuestas": [
+        {
+          "sinco": "2121",
+          "nombre": "Contadores y auditores",
+          "aioe": 0.989,
+          "empleo": 16041
+        },
+        {
+          "sinco": "1212",
+          "nombre": "Directores y gerentes en servicios contables, financieros, b",
+          "aioe": 0.981,
+          "empleo": 459
+        },
+        {
+          "sinco": "1512",
+          "nombre": "Coordinadores y jefes de área en servicios contables, financ",
+          "aioe": 0.981,
+          "empleo": 1237
+        },
+        {
+          "sinco": "1524",
+          "nombre": "Coordinadores y jefes de área en servicios legales, jueces c",
+          "aioe": 0.978,
+          "empleo": 165
+        },
+        {
+          "sinco": "1224",
+          "nombre": "Jueces de juzgado, directores y gerentes en servicios legale",
+          "aioe": 0.978,
+          "empleo": 313
+        }
+      ]
+    },
+    {
+      "ent_code": "31",
+      "nombre": "Yucatán",
+      "poblacion": 1308262,
+      "informalidad": 0.6285,
+      "exposicion_efectiva": 0.187,
+      "exposicion_teorica": 0.2624,
+      "acceso_digital": 0.4782,
+      "top_ocupaciones": [
+        {
+          "sinco": "4211",
+          "nombre": "Empleados de ventas, despachadores y dependientes en comerci",
+          "aioe": 0.631,
+          "empleo": 84721,
+          "informalidad": 0.653
+        },
+        {
+          "sinco": "9611",
+          "nombre": "Trabajadores domésticos",
+          "aioe": 0.289,
+          "empleo": 47313,
+          "informalidad": 0.951
+        },
+        {
+          "sinco": "4111",
+          "nombre": "Comerciantes en establecimientos",
+          "aioe": 0.944,
+          "empleo": 43193,
+          "informalidad": 0.988
+        },
+        {
+          "sinco": "7121",
+          "nombre": "Albañiles, mamposteros y afines",
+          "aioe": 0.223,
+          "empleo": 42647,
+          "informalidad": 0.924
+        },
+        {
+          "sinco": "9621",
+          "nombre": "Barrenderos y trabajadores de limpieza (excepto en hoteles y",
+          "aioe": 0.33,
+          "empleo": 36181,
+          "informalidad": 0.534
+        }
+      ],
+      "top_expuestas": [
+        {
+          "sinco": "2121",
+          "nombre": "Contadores y auditores",
+          "aioe": 0.989,
+          "empleo": 9152
+        },
+        {
+          "sinco": "1212",
+          "nombre": "Directores y gerentes en servicios contables, financieros, b",
+          "aioe": 0.981,
+          "empleo": 2049
+        },
+        {
+          "sinco": "1512",
+          "nombre": "Coordinadores y jefes de área en servicios contables, financ",
+          "aioe": 0.981,
+          "empleo": 1723
+        },
+        {
+          "sinco": "1224",
+          "nombre": "Jueces de juzgado, directores y gerentes en servicios legale",
+          "aioe": 0.978,
+          "empleo": 314
+        },
+        {
+          "sinco": "1524",
+          "nombre": "Coordinadores y jefes de área en servicios legales, jueces c",
+          "aioe": 0.978,
+          "empleo": 876
+        }
+      ]
+    },
+    {
+      "ent_code": "13",
+      "nombre": "Hidalgo",
+      "poblacion": 1562294,
+      "informalidad": 0.7262,
+      "exposicion_efectiva": 0.1765,
+      "exposicion_teorica": 0.2673,
+      "acceso_digital": 0.5079,
+      "top_ocupaciones": [
+        {
+          "sinco": "4211",
+          "nombre": "Empleados de ventas, despachadores y dependientes en comerci",
+          "aioe": 0.631,
+          "empleo": 115485,
+          "informalidad": 0.72
+        },
+        {
+          "sinco": "4111",
+          "nombre": "Comerciantes en establecimientos",
+          "aioe": 0.944,
+          "empleo": 84238,
+          "informalidad": 0.996
+        },
+        {
+          "sinco": "9111",
+          "nombre": "Trabajadores de apoyo en actividades agrícolas",
+          "aioe": 0.33,
+          "empleo": 70303,
+          "informalidad": 0.986
+        },
+        {
+          "sinco": "7121",
+          "nombre": "Albañiles, mamposteros y afines",
+          "aioe": 0.223,
+          "empleo": 65201,
+          "informalidad": 0.982
+        },
+        {
+          "sinco": "9611",
+          "nombre": "Trabajadores domésticos",
+          "aioe": 0.289,
+          "empleo": 60249,
+          "informalidad": 0.99
+        }
+      ],
+      "top_expuestas": [
+        {
+          "sinco": "2212",
+          "nombre": "Investigadores y profesionistas en matemáticas, estadística ",
+          "aioe": 0.997,
+          "empleo": 77
+        },
+        {
+          "sinco": "2121",
+          "nombre": "Contadores y auditores",
+          "aioe": 0.989,
+          "empleo": 8440
+        },
+        {
+          "sinco": "1512",
+          "nombre": "Coordinadores y jefes de área en servicios contables, financ",
+          "aioe": 0.981,
+          "empleo": 1549
+        },
+        {
+          "sinco": "1212",
+          "nombre": "Directores y gerentes en servicios contables, financieros, b",
+          "aioe": 0.981,
+          "empleo": 860
+        },
+        {
+          "sinco": "1524",
+          "nombre": "Coordinadores y jefes de área en servicios legales, jueces c",
+          "aioe": 0.978,
+          "empleo": 183
+        }
+      ]
+    },
+    {
+      "ent_code": "04",
+      "nombre": "Campeche",
+      "poblacion": 447839,
+      "informalidad": 0.6444,
+      "exposicion_efectiva": 0.1672,
+      "exposicion_teorica": 0.2311,
+      "acceso_digital": 0.4132,
+      "top_ocupaciones": [
+        {
+          "sinco": "4211",
+          "nombre": "Empleados de ventas, despachadores y dependientes en comerci",
+          "aioe": 0.631,
+          "empleo": 24324,
+          "informalidad": 0.651
+        },
+        {
+          "sinco": "6111",
+          "nombre": "Trabajadores en el cultivo de maíz y/o frijol",
+          "aioe": 0.33,
+          "empleo": 22903,
+          "informalidad": 1.0
+        },
+        {
+          "sinco": "4111",
+          "nombre": "Comerciantes en establecimientos",
+          "aioe": 0.944,
+          "empleo": 21432,
+          "informalidad": 1.0
+        },
+        {
+          "sinco": "9111",
+          "nombre": "Trabajadores de apoyo en actividades agrícolas",
+          "aioe": 0.33,
+          "empleo": 14106,
+          "informalidad": 0.949
+        },
+        {
+          "sinco": "9611",
+          "nombre": "Trabajadores domésticos",
+          "aioe": 0.289,
+          "empleo": 13123,
+          "informalidad": 0.967
+        }
+      ],
+      "top_expuestas": [
+        {
+          "sinco": "2212",
+          "nombre": "Investigadores y profesionistas en matemáticas, estadística ",
+          "aioe": 0.997,
+          "empleo": 51
+        },
+        {
+          "sinco": "2121",
+          "nombre": "Contadores y auditores",
+          "aioe": 0.989,
+          "empleo": 2452
+        },
+        {
+          "sinco": "1512",
+          "nombre": "Coordinadores y jefes de área en servicios contables, financ",
+          "aioe": 0.981,
+          "empleo": 517
+        },
+        {
+          "sinco": "1212",
+          "nombre": "Directores y gerentes en servicios contables, financieros, b",
+          "aioe": 0.981,
+          "empleo": 403
+        },
+        {
+          "sinco": "1226",
+          "nombre": "Directores en servicios de vigilancia y seguridad",
+          "aioe": 0.978,
+          "empleo": 69
+        }
+      ]
+    },
+    {
+      "ent_code": "10",
+      "nombre": "Durango",
+      "poblacion": 930311,
+      "informalidad": 0.5827,
+      "exposicion_efectiva": 0.167,
+      "exposicion_teorica": 0.2255,
+      "acceso_digital": 0.4149,
+      "top_ocupaciones": [
+        {
+          "sinco": "4211",
+          "nombre": "Empleados de ventas, despachadores y dependientes en comerci",
+          "aioe": 0.631,
+          "empleo": 56147,
+          "informalidad": 0.619
+        },
+        {
+          "sinco": "4111",
+          "nombre": "Comerciantes en establecimientos",
+          "aioe": 0.944,
+          "empleo": 45636,
+          "informalidad": 0.988
+        },
+        {
+          "sinco": "9111",
+          "nombre": "Trabajadores de apoyo en actividades agrícolas",
+          "aioe": 0.33,
+          "empleo": 34156,
+          "informalidad": 0.963
+        },
+        {
+          "sinco": "7121",
+          "nombre": "Albañiles, mamposteros y afines",
+          "aioe": 0.223,
+          "empleo": 32579,
+          "informalidad": 0.876
+        },
+        {
+          "sinco": "6111",
+          "nombre": "Trabajadores en el cultivo de maíz y/o frijol",
+          "aioe": 0.33,
+          "empleo": 25592,
+          "informalidad": 0.989
+        }
+      ],
+      "top_expuestas": [
+        {
+          "sinco": "2121",
+          "nombre": "Contadores y auditores",
+          "aioe": 0.989,
+          "empleo": 6837
+        },
+        {
+          "sinco": "1212",
+          "nombre": "Directores y gerentes en servicios contables, financieros, b",
+          "aioe": 0.981,
+          "empleo": 526
+        },
+        {
+          "sinco": "1512",
+          "nombre": "Coordinadores y jefes de área en servicios contables, financ",
+          "aioe": 0.981,
+          "empleo": 565
+        },
+        {
+          "sinco": "1224",
+          "nombre": "Jueces de juzgado, directores y gerentes en servicios legale",
+          "aioe": 0.978,
+          "empleo": 110
+        },
+        {
+          "sinco": "1524",
+          "nombre": "Coordinadores y jefes de área en servicios legales, jueces c",
+          "aioe": 0.978,
+          "empleo": 206
+        }
+      ]
+    },
+    {
+      "ent_code": "18",
+      "nombre": "Nayarit",
+      "poblacion": 681820,
+      "informalidad": 0.6179,
+      "exposicion_efectiva": 0.1661,
+      "exposicion_teorica": 0.2302,
+      "acceso_digital": 0.4273,
+      "top_ocupaciones": [
+        {
+          "sinco": "9111",
+          "nombre": "Trabajadores de apoyo en actividades agrícolas",
+          "aioe": 0.33,
+          "empleo": 48445,
+          "informalidad": 0.905
+        },
+        {
+          "sinco": "4211",
+          "nombre": "Empleados de ventas, despachadores y dependientes en comerci",
+          "aioe": 0.631,
+          "empleo": 42243,
+          "informalidad": 0.598
+        },
+        {
+          "sinco": "4111",
+          "nombre": "Comerciantes en establecimientos",
+          "aioe": 0.944,
+          "empleo": 31164,
+          "informalidad": 0.995
+        },
+        {
+          "sinco": "9221",
+          "nombre": "Trabajadores de apoyo en la construcción",
+          "aioe": 0.219,
+          "empleo": 17146,
+          "informalidad": 0.783
+        },
+        {
+          "sinco": "7121",
+          "nombre": "Albañiles, mamposteros y afines",
+          "aioe": 0.223,
+          "empleo": 16425,
+          "informalidad": 0.836
+        }
+      ],
+      "top_expuestas": [
+        {
+          "sinco": "2121",
+          "nombre": "Contadores y auditores",
+          "aioe": 0.989,
+          "empleo": 3028
+        },
+        {
+          "sinco": "1212",
+          "nombre": "Directores y gerentes en servicios contables, financieros, b",
+          "aioe": 0.981,
+          "empleo": 166
+        },
+        {
+          "sinco": "1512",
+          "nombre": "Coordinadores y jefes de área en servicios contables, financ",
+          "aioe": 0.981,
+          "empleo": 437
+        },
+        {
+          "sinco": "1224",
+          "nombre": "Jueces de juzgado, directores y gerentes en servicios legale",
+          "aioe": 0.978,
+          "empleo": 82
+        },
+        {
+          "sinco": "2112",
+          "nombre": "Profesionistas y consultores en mercadotecnia, publicidad, c",
+          "aioe": 0.976,
+          "empleo": 564
+        }
+      ]
+    },
+    {
+      "ent_code": "16",
+      "nombre": "Michoacán",
+      "poblacion": 2335860,
+      "informalidad": 0.7287,
+      "exposicion_efectiva": 0.1647,
+      "exposicion_teorica": 0.2481,
+      "acceso_digital": 0.4774,
+      "top_ocupaciones": [
+        {
+          "sinco": "9111",
+          "nombre": "Trabajadores de apoyo en actividades agrícolas",
+          "aioe": 0.33,
+          "empleo": 173968,
+          "informalidad": 0.936
+        },
+        {
+          "sinco": "4211",
+          "nombre": "Empleados de ventas, despachadores y dependientes en comerci",
+          "aioe": 0.631,
+          "empleo": 156160,
+          "informalidad": 0.713
+        },
+        {
+          "sinco": "4111",
+          "nombre": "Comerciantes en establecimientos",
+          "aioe": 0.944,
+          "empleo": 132797,
+          "informalidad": 0.995
+        },
+        {
+          "sinco": "6114",
+          "nombre": "Trabajadores en el cultivo de frutales",
+          "aioe": 0.443,
+          "empleo": 121535,
+          "informalidad": 0.947
+        },
+        {
+          "sinco": "7121",
+          "nombre": "Albañiles, mamposteros y afines",
+          "aioe": 0.223,
+          "empleo": 90685,
+          "informalidad": 0.929
+        }
+      ],
+      "top_expuestas": [
+        {
+          "sinco": "2121",
+          "nombre": "Contadores y auditores",
+          "aioe": 0.989,
+          "empleo": 11673
+        },
+        {
+          "sinco": "1212",
+          "nombre": "Directores y gerentes en servicios contables, financieros, b",
+          "aioe": 0.981,
+          "empleo": 4408
+        },
+        {
+          "sinco": "1512",
+          "nombre": "Coordinadores y jefes de área en servicios contables, financ",
+          "aioe": 0.981,
+          "empleo": 57
+        },
+        {
+          "sinco": "1524",
+          "nombre": "Coordinadores y jefes de área en servicios legales, jueces c",
+          "aioe": 0.978,
+          "empleo": 318
+        },
+        {
+          "sinco": "1224",
+          "nombre": "Jueces de juzgado, directores y gerentes en servicios legale",
+          "aioe": 0.978,
+          "empleo": 76
+        }
+      ]
+    },
+    {
+      "ent_code": "25",
+      "nombre": "Sinaloa",
+      "poblacion": 1501934,
+      "informalidad": 0.5278,
+      "exposicion_efectiva": 0.1506,
+      "exposicion_teorica": 0.198,
+      "acceso_digital": 0.3518,
+      "top_ocupaciones": [
+        {
+          "sinco": "4211",
+          "nombre": "Empleados de ventas, despachadores y dependientes en comerci",
+          "aioe": 0.631,
+          "empleo": 92337,
+          "informalidad": 0.457
+        },
+        {
+          "sinco": "4111",
+          "nombre": "Comerciantes en establecimientos",
+          "aioe": 0.944,
+          "empleo": 74968,
+          "informalidad": 0.992
+        },
+        {
+          "sinco": "9111",
+          "nombre": "Trabajadores de apoyo en actividades agrícolas",
+          "aioe": 0.33,
+          "empleo": 43603,
+          "informalidad": 0.788
+        },
+        {
+          "sinco": "9611",
+          "nombre": "Trabajadores domésticos",
+          "aioe": 0.289,
+          "empleo": 36570,
+          "informalidad": 0.909
+        },
+        {
+          "sinco": "7121",
+          "nombre": "Albañiles, mamposteros y afines",
+          "aioe": 0.223,
+          "empleo": 34392,
+          "informalidad": 0.793
+        }
+      ],
+      "top_expuestas": [
+        {
+          "sinco": "2121",
+          "nombre": "Contadores y auditores",
+          "aioe": 0.989,
+          "empleo": 11124
+        },
+        {
+          "sinco": "1212",
+          "nombre": "Directores y gerentes en servicios contables, financieros, b",
+          "aioe": 0.981,
+          "empleo": 2140
+        },
+        {
+          "sinco": "1512",
+          "nombre": "Coordinadores y jefes de área en servicios contables, financ",
+          "aioe": 0.981,
+          "empleo": 964
+        },
+        {
+          "sinco": "1524",
+          "nombre": "Coordinadores y jefes de área en servicios legales, jueces c",
+          "aioe": 0.978,
+          "empleo": 1233
+        },
+        {
+          "sinco": "1226",
+          "nombre": "Directores en servicios de vigilancia y seguridad",
+          "aioe": 0.978,
+          "empleo": 418
+        }
+      ]
+    },
+    {
+      "ent_code": "27",
+      "nombre": "Tabasco",
+      "poblacion": 1190659,
+      "informalidad": 0.6726,
+      "exposicion_efectiva": 0.1441,
+      "exposicion_teorica": 0.2129,
+      "acceso_digital": 0.4086,
+      "top_ocupaciones": [
+        {
+          "sinco": "4211",
+          "nombre": "Empleados de ventas, despachadores y dependientes en comerci",
+          "aioe": 0.631,
+          "empleo": 65137,
+          "informalidad": 0.621
+        },
+        {
+          "sinco": "4111",
+          "nombre": "Comerciantes en establecimientos",
+          "aioe": 0.944,
+          "empleo": 46114,
+          "informalidad": 1.0
+        },
+        {
+          "sinco": "9221",
+          "nombre": "Trabajadores de apoyo en la construcción",
+          "aioe": 0.219,
+          "empleo": 42345,
+          "informalidad": 0.889
+        },
+        {
+          "sinco": "9611",
+          "nombre": "Trabajadores domésticos",
+          "aioe": 0.289,
+          "empleo": 41903,
+          "informalidad": 0.989
+        },
+        {
+          "sinco": "9111",
+          "nombre": "Trabajadores de apoyo en actividades agrícolas",
+          "aioe": 0.33,
+          "empleo": 40462,
+          "informalidad": 0.982
+        }
+      ],
+      "top_expuestas": [
+        {
+          "sinco": "2212",
+          "nombre": "Investigadores y profesionistas en matemáticas, estadística ",
+          "aioe": 0.997,
+          "empleo": 141
+        },
+        {
+          "sinco": "2121",
+          "nombre": "Contadores y auditores",
+          "aioe": 0.989,
+          "empleo": 4393
+        },
+        {
+          "sinco": "1212",
+          "nombre": "Directores y gerentes en servicios contables, financieros, b",
+          "aioe": 0.981,
+          "empleo": 225
+        },
+        {
+          "sinco": "1224",
+          "nombre": "Jueces de juzgado, directores y gerentes en servicios legale",
+          "aioe": 0.978,
+          "empleo": 410
+        },
+        {
+          "sinco": "1524",
+          "nombre": "Coordinadores y jefes de área en servicios legales, jueces c",
+          "aioe": 0.978,
+          "empleo": 58
+        }
+      ]
+    },
+    {
+      "ent_code": "20",
+      "nombre": "Oaxaca",
+      "poblacion": 1868872,
+      "informalidad": 0.8177,
+      "exposicion_efectiva": 0.1345,
+      "exposicion_teorica": 0.2102,
+      "acceso_digital": 0.3974,
+      "top_ocupaciones": [
+        {
+          "sinco": "6111",
+          "nombre": "Trabajadores en el cultivo de maíz y/o frijol",
+          "aioe": 0.33,
+          "empleo": 240939,
+          "informalidad": 0.996
+        },
+        {
+          "sinco": "9111",
+          "nombre": "Trabajadores de apoyo en actividades agrícolas",
+          "aioe": 0.33,
+          "empleo": 148407,
+          "informalidad": 0.999
+        },
+        {
+          "sinco": "4211",
+          "nombre": "Empleados de ventas, despachadores y dependientes en comerci",
+          "aioe": 0.631,
+          "empleo": 113134,
+          "informalidad": 0.846
+        },
+        {
+          "sinco": "4111",
+          "nombre": "Comerciantes en establecimientos",
+          "aioe": 0.944,
+          "empleo": 95482,
+          "informalidad": 0.998
+        },
+        {
+          "sinco": "9221",
+          "nombre": "Trabajadores de apoyo en la construcción",
+          "aioe": 0.219,
+          "empleo": 87153,
+          "informalidad": 0.998
+        }
+      ],
+      "top_expuestas": [
+        {
+          "sinco": "2121",
+          "nombre": "Contadores y auditores",
+          "aioe": 0.989,
+          "empleo": 4451
+        },
+        {
+          "sinco": "1212",
+          "nombre": "Directores y gerentes en servicios contables, financieros, b",
+          "aioe": 0.981,
+          "empleo": 932
+        },
+        {
+          "sinco": "1512",
+          "nombre": "Coordinadores y jefes de área en servicios contables, financ",
+          "aioe": 0.981,
+          "empleo": 1182
+        },
+        {
+          "sinco": "1524",
+          "nombre": "Coordinadores y jefes de área en servicios legales, jueces c",
+          "aioe": 0.978,
+          "empleo": 77
+        },
+        {
+          "sinco": "1224",
+          "nombre": "Jueces de juzgado, directores y gerentes en servicios legale",
+          "aioe": 0.978,
+          "empleo": 183
+        }
+      ]
+    },
+    {
+      "ent_code": "12",
+      "nombre": "Guerrero",
+      "poblacion": 1632524,
+      "informalidad": 0.791,
+      "exposicion_efectiva": 0.1294,
+      "exposicion_teorica": 0.1969,
+      "acceso_digital": 0.3726,
+      "top_ocupaciones": [
+        {
+          "sinco": "6111",
+          "nombre": "Trabajadores en el cultivo de maíz y/o frijol",
+          "aioe": 0.33,
+          "empleo": 231790,
+          "informalidad": 0.999
+        },
+        {
+          "sinco": "4111",
+          "nombre": "Comerciantes en establecimientos",
+          "aioe": 0.944,
+          "empleo": 98455,
+          "informalidad": 0.998
+        },
+        {
+          "sinco": "9111",
+          "nombre": "Trabajadores de apoyo en actividades agrícolas",
+          "aioe": 0.33,
+          "empleo": 92339,
+          "informalidad": 0.996
+        },
+        {
+          "sinco": "4211",
+          "nombre": "Empleados de ventas, despachadores y dependientes en comerci",
+          "aioe": 0.631,
+          "empleo": 83576,
+          "informalidad": 0.799
+        },
+        {
+          "sinco": "9221",
+          "nombre": "Trabajadores de apoyo en la construcción",
+          "aioe": 0.219,
+          "empleo": 58778,
+          "informalidad": 0.956
+        }
+      ],
+      "top_expuestas": [
+        {
+          "sinco": "2121",
+          "nombre": "Contadores y auditores",
+          "aioe": 0.989,
+          "empleo": 4827
+        },
+        {
+          "sinco": "1212",
+          "nombre": "Directores y gerentes en servicios contables, financieros, b",
+          "aioe": 0.981,
+          "empleo": 51
+        },
+        {
+          "sinco": "1524",
+          "nombre": "Coordinadores y jefes de área en servicios legales, jueces c",
+          "aioe": 0.978,
+          "empleo": 879
+        },
+        {
+          "sinco": "2112",
+          "nombre": "Profesionistas y consultores en mercadotecnia, publicidad, c",
+          "aioe": 0.976,
+          "empleo": 157
+        },
+        {
+          "sinco": "2511",
+          "nombre": "Auxiliares en administración, mercadotecnia, comercializació",
+          "aioe": 0.976,
+          "empleo": 5336
+        }
+      ]
+    },
+    {
+      "ent_code": "07",
+      "nombre": "Chiapas",
+      "poblacion": 2363921,
+      "informalidad": 0.7948,
+      "exposicion_efectiva": 0.109,
+      "exposicion_teorica": 0.1657,
+      "acceso_digital": 0.3162,
+      "top_ocupaciones": [
+        {
+          "sinco": "6111",
+          "nombre": "Trabajadores en el cultivo de maíz y/o frijol",
+          "aioe": 0.33,
+          "empleo": 332375,
+          "informalidad": 0.996
+        },
+        {
+          "sinco": "9111",
+          "nombre": "Trabajadores de apoyo en actividades agrícolas",
+          "aioe": 0.33,
+          "empleo": 219458,
+          "informalidad": 0.984
+        },
+        {
+          "sinco": "4211",
+          "nombre": "Empleados de ventas, despachadores y dependientes en comerci",
+          "aioe": 0.631,
+          "empleo": 126144,
+          "informalidad": 0.766
+        },
+        {
+          "sinco": "4111",
+          "nombre": "Comerciantes en establecimientos",
+          "aioe": 0.944,
+          "empleo": 116804,
+          "informalidad": 1.0
+        },
+        {
+          "sinco": "9221",
+          "nombre": "Trabajadores de apoyo en la construcción",
+          "aioe": 0.219,
+          "empleo": 107023,
+          "informalidad": 0.988
+        }
+      ],
+      "top_expuestas": [
+        {
+          "sinco": "2121",
+          "nombre": "Contadores y auditores",
+          "aioe": 0.989,
+          "empleo": 12385
+        },
+        {
+          "sinco": "1212",
+          "nombre": "Directores y gerentes en servicios contables, financieros, b",
+          "aioe": 0.981,
+          "empleo": 1658
+        },
+        {
+          "sinco": "1524",
+          "nombre": "Coordinadores y jefes de área en servicios legales, jueces c",
+          "aioe": 0.978,
+          "empleo": 639
+        },
+        {
+          "sinco": "1224",
+          "nombre": "Jueces de juzgado, directores y gerentes en servicios legale",
+          "aioe": 0.978,
+          "empleo": 143
+        },
+        {
+          "sinco": "1226",
+          "nombre": "Directores en servicios de vigilancia y seguridad",
+          "aioe": 0.978,
+          "empleo": 112
+        }
+      ]
+    }
+  ],
+  "quintiles": [
+    {
+      "quintil": "Q1_Muy_baja",
+      "poblacion": 13384443,
+      "informalidad": 0.7468,
+      "exposicion_efectiva": 0.0489,
+      "exposicion_teorica": 0.0844
+    },
+    {
+      "quintil": "Q2_Baja",
+      "poblacion": 11058724,
+      "informalidad": 0.6763,
+      "exposicion_efectiva": 0.138,
+      "exposicion_teorica": 0.2073
+    },
+    {
+      "quintil": "Q3_Media",
+      "poblacion": 11172050,
+      "informalidad": 0.5372,
+      "exposicion_efectiva": 0.2139,
+      "exposicion_teorica": 0.2931
+    },
+    {
+      "quintil": "Q4_Alta",
+      "poblacion": 11919162,
+      "informalidad": 0.5238,
+      "exposicion_efectiva": 0.2986,
+      "exposicion_teorica": 0.4047
+    },
+    {
+      "quintil": "Q5_Muy_alta",
+      "poblacion": 15754516,
+      "informalidad": 0.4595,
+      "exposicion_efectiva": 0.5093,
+      "exposicion_teorica": 0.6611
+    }
+  ],
+  "brecha_digital": {
+    "urbano": {
+      "acceso_digital": 0.6949,
+      "poblacion": 51519728,
+      "informalidad": 0.5312
+    },
+    "rural": {
+      "acceso_digital": 0.2869,
+      "poblacion": 11769167,
+      "informalidad": 0.8149
+    }
+  },
+  "scatter_estados": [
+    {
+      "nombre": "Ciudad de México",
+      "ent_code": "09",
+      "x": 0.5073,
+      "y": 0.4835,
+      "size": 5272738,
+      "acceso_digital": 0.9997
+    },
+    {
+      "nombre": "México",
+      "ent_code": "15",
+      "x": 0.5756,
+      "y": 0.3317,
+      "size": 8636238,
+      "acceso_digital": 0.7888
+    },
+    {
+      "nombre": "Chihuahua",
+      "ent_code": "08",
+      "x": 0.392,
+      "y": 0.2959,
+      "size": 1927961,
+      "acceso_digital": 0.6435
+    },
+    {
+      "nombre": "Aguascalientes",
+      "ent_code": "01",
+      "x": 0.4561,
+      "y": 0.2954,
+      "size": 711145,
+      "acceso_digital": 0.679
+    },
+    {
+      "nombre": "Nuevo León",
+      "ent_code": "19",
+      "x": 0.3827,
+      "y": 0.2925,
+      "size": 3182541,
+      "acceso_digital": 0.6239
+    },
+    {
+      "nombre": "Coahuila",
+      "ent_code": "05",
+      "x": 0.3632,
+      "y": 0.2887,
+      "size": 1711599,
+      "acceso_digital": 0.6445
+    },
+    {
+      "nombre": "Querétaro",
+      "ent_code": "22",
+      "x": 0.4714,
+      "y": 0.283,
+      "size": 1290682,
+      "acceso_digital": 0.6382
+    },
+    {
+      "nombre": "Colima",
+      "ent_code": "06",
+      "x": 0.5486,
+      "y": 0.2776,
+      "size": 415213,
+      "acceso_digital": 0.6572
+    },
+    {
+      "nombre": "Baja California",
+      "ent_code": "02",
+      "x": 0.3833,
+      "y": 0.2724,
+      "size": 1850053,
+      "acceso_digital": 0.6072
+    },
+    {
+      "nombre": "Jalisco",
+      "ent_code": "14",
+      "x": 0.5412,
+      "y": 0.2689,
+      "size": 4112747,
+      "acceso_digital": 0.6664
+    },
+    {
+      "nombre": "Morelos",
+      "ent_code": "17",
+      "x": 0.7015,
+      "y": 0.2536,
+      "size": 964546,
+      "acceso_digital": 0.7107
+    },
+    {
+      "nombre": "Quintana Roo",
+      "ent_code": "23",
+      "x": 0.483,
+      "y": 0.2434,
+      "size": 1032584,
+      "acceso_digital": 0.5803
+    },
+    {
+      "nombre": "Sonora",
+      "ent_code": "26",
+      "x": 0.4769,
+      "y": 0.2352,
+      "size": 1577047,
+      "acceso_digital": 0.5664
+    },
+    {
+      "nombre": "San Luis Potosí",
+      "ent_code": "24",
+      "x": 0.5919,
+      "y": 0.233,
+      "size": 1335877,
+      "acceso_digital": 0.5942
+    },
+    {
+      "nombre": "Tamaulipas",
+      "ent_code": "28",
+      "x": 0.4769,
+      "y": 0.2312,
+      "size": 1753251,
+      "acceso_digital": 0.5417
+    },
+    {
+      "nombre": "Guanajuato",
+      "ent_code": "11",
+      "x": 0.5641,
+      "y": 0.2303,
+      "size": 3002948,
+      "acceso_digital": 0.5946
+    },
+    {
+      "nombre": "Baja California Sur",
+      "ent_code": "03",
+      "x": 0.4337,
+      "y": 0.2292,
+      "size": 502105,
+      "acceso_digital": 0.5223
+    },
+    {
+      "nombre": "Tlaxcala",
+      "ent_code": "29",
+      "x": 0.6991,
+      "y": 0.2101,
+      "size": 747313,
+      "acceso_digital": 0.6246
+    },
+    {
+      "nombre": "Puebla",
+      "ent_code": "21",
+      "x": 0.7594,
+      "y": 0.2093,
+      "size": 3261374,
+      "acceso_digital": 0.6025
+    },
+    {
+      "nombre": "Zacatecas",
+      "ent_code": "32",
+      "x": 0.6584,
+      "y": 0.2078,
+      "size": 748985,
+      "acceso_digital": 0.5716
+    },
+    {
+      "nombre": "Veracruz",
+      "ent_code": "30",
+      "x": 0.7179,
+      "y": 0.2013,
+      "size": 3427652,
+      "acceso_digital": 0.5786
+    },
+    {
+      "nombre": "Yucatán",
+      "ent_code": "31",
+      "x": 0.6285,
+      "y": 0.187,
+      "size": 1308262,
+      "acceso_digital": 0.4782
+    },
+    {
+      "nombre": "Hidalgo",
+      "ent_code": "13",
+      "x": 0.7262,
+      "y": 0.1765,
+      "size": 1562294,
+      "acceso_digital": 0.5079
+    },
+    {
+      "nombre": "Campeche",
+      "ent_code": "04",
+      "x": 0.6444,
+      "y": 0.1672,
+      "size": 447839,
+      "acceso_digital": 0.4132
+    },
+    {
+      "nombre": "Durango",
+      "ent_code": "10",
+      "x": 0.5827,
+      "y": 0.167,
+      "size": 930311,
+      "acceso_digital": 0.4149
+    },
+    {
+      "nombre": "Nayarit",
+      "ent_code": "18",
+      "x": 0.6179,
+      "y": 0.1661,
+      "size": 681820,
+      "acceso_digital": 0.4273
+    },
+    {
+      "nombre": "Michoacán",
+      "ent_code": "16",
+      "x": 0.7287,
+      "y": 0.1647,
+      "size": 2335860,
+      "acceso_digital": 0.4774
+    },
+    {
+      "nombre": "Sinaloa",
+      "ent_code": "25",
+      "x": 0.5278,
+      "y": 0.1506,
+      "size": 1501934,
+      "acceso_digital": 0.3518
+    },
+    {
+      "nombre": "Tabasco",
+      "ent_code": "27",
+      "x": 0.6726,
+      "y": 0.1441,
+      "size": 1190659,
+      "acceso_digital": 0.4086
+    },
+    {
+      "nombre": "Oaxaca",
+      "ent_code": "20",
+      "x": 0.8177,
+      "y": 0.1345,
+      "size": 1868872,
+      "acceso_digital": 0.3974
+    },
+    {
+      "nombre": "Guerrero",
+      "ent_code": "12",
+      "x": 0.791,
+      "y": 0.1294,
+      "size": 1632524,
+      "acceso_digital": 0.3726
+    },
+    {
+      "nombre": "Chiapas",
+      "ent_code": "07",
+      "x": 0.7948,
+      "y": 0.109,
+      "size": 2363921,
+      "acceso_digital": 0.3162
+    }
+  ],
+  "ocupaciones_emblematicas": [
+    {
+      "sinco": "9521",
+      "nombre": "Preparadores y vendedores ambulantes de alimentos",
+      "aioe": 0.681,
+      "informalidad": 0.985,
+      "exposicion_efectiva": 0.221,
+      "poblacion": 823632
+    },
+    {
+      "sinco": "4111",
+      "nombre": "Comerciantes en establecimientos",
+      "aioe": 0.944,
+      "informalidad": 0.991,
+      "exposicion_efectiva": 0.304,
+      "poblacion": 3153653
+    },
+    {
+      "sinco": "2411",
+      "nombre": "Médicos generales y familiares",
+      "aioe": 0.805,
+      "informalidad": 0.417,
+      "exposicion_efectiva": 0.442,
+      "poblacion": 219746
+    },
+    {
+      "sinco": "2511",
+      "nombre": "Auxiliares en administración, mercadotecnia, comercializació",
+      "aioe": 0.976,
+      "informalidad": 0.175,
+      "exposicion_efectiva": 0.613,
+      "poblacion": 541737
+    },
+    {
+      "sinco": "1511",
+      "nombre": "Coordinadores y jefes de área en administración, recursos hu",
+      "aioe": 0.812,
+      "informalidad": 0.083,
+      "exposicion_efectiva": 0.566,
+      "poblacion": 242530
+    },
+    {
+      "sinco": "8342",
+      "nombre": "Conductores de autobuses, camiones, camionetas, taxis y auto",
+      "aioe": 0.438,
+      "informalidad": 0.835,
+      "exposicion_efectiva": 0.172,
+      "poblacion": 1446749
+    },
+    {
+      "sinco": "6111",
+      "nombre": "Trabajadores en el cultivo de maíz y/o frijol",
+      "aioe": 0.33,
+      "informalidad": 0.993,
+      "exposicion_efectiva": 0.054,
+      "poblacion": 1801800
+    },
+    {
+      "sinco": "9611",
+      "nombre": "Trabajadores domésticos",
+      "aioe": 0.289,
+      "informalidad": 0.954,
+      "exposicion_efectiva": 0.094,
+      "poblacion": 1928389
+    },
+    {
+      "sinco": "2131",
+      "nombre": "Antropólogos, arqueólogos e historiadores",
+      "aioe": 0.921,
+      "informalidad": 0.578,
+      "exposicion_efectiva": 0.491,
+      "poblacion": 2061
+    },
+    {
+      "sinco": "2642",
+      "nombre": "Electricistas y linieros",
+      "aioe": 0.45,
+      "informalidad": 0.577,
+      "exposicion_efectiva": 0.203,
+      "poblacion": 289900
+    }
+  ]
+}
